@@ -50,7 +50,3 @@ a strong engineering base in AI, applied to problems worth solving
 [LinkedIn](https://www.linkedin.com/in/vanshvv) &nbsp;·&nbsp;
 [LeetCode](https://leetcode.com/u/Vansh1121) &nbsp;·&nbsp;
 [Email](mailto:vanshvermax@gmail.com)
-
-<br>
-
-<img height="140" src="https://github-readme-stats.vercel.app/api?username=vanshvv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&icon_color=8b949e&title_color=8b949e&text_color=8b949e" alt="stats"/>
